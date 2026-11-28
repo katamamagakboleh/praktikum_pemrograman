@@ -1,9 +1,3 @@
-<<<<<<< HEAD
-#include <iostream>
-
-int main(){
-    std::cout << "hallo semuanya" << std::endl;
-=======
 #include <cstring>
 #include <iostream>
 #include <string>
@@ -29,6 +23,5 @@ int main(){
          std::cout << "Perbandingan std::string memakai ==\n";
     }
 
->>>>>>> 0314485 (menambah perubahan)
     return 0;
 }
