@@ -1,0 +1,18 @@
+#include <iostream>
+
+int main() {
+        int a = 7, b =3;
+        std::cout << "a                  : " << a << '\n';
+        std::cout << "b                  : " << b << '\n';
+        std::cout << "a + b              : " << a + b << '\n';
+        std::cout << "a - b              : " << a - b << '\n';
+        std::cout << "a * b              : " << a * b << '\n';
+
+        std::cout << "a / b              : " << a / b << " <- 7/3 = 2, bukan 2.33\n";
+        std::cout << "a / b              : " << static_cast<double>(a) / b << '\n';
+        std::cout << "a % b              : " << a % b << " <- sisa bagian\n";
+        
+        int n = 41;
+        std::cout << n << (n % 2 == 0 ? " adalah bilangan genap\n" : " adalah bilangan ganjil\n");
+        return 0; 
+}

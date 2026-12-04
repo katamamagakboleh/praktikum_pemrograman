@@ -5,7 +5,7 @@ int main() {
      std::cout << "angka: ";
     std::cin >> n;
 
-    int suku = 2;
+    int suku = 2; 
     int beda = 7;
     long long jumlah = 0;
     int ganjil = 0;
